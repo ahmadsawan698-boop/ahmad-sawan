@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - أدوات كهربائية</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <nav class="sidebar">
+      <div class="logo">⚡ أدوات كهربائية</div>
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="products.html">Products</a>
+      <a href="inventory.html">Inventory</a>
+      <a href="sales.html">Sales</a>
+      <a href="reports.html">Reports</a>
+      <a href="customers.html">Customers</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+    <!-- Main Content -->
+    <main class="main">
+      <header class="topnav">
+        <div class="logo">⚙️ POS Dashboard</div>
+        <div class="actions">
+          <button id="langToggle" data-lang="en">عربي</button>
+          <button id="profileBtn">User ▼</button>
+        </div>
+      </header>
+      <section class="cards">
+        <div class="card">
+          <h3>Total Sales Today</h3>
+          <p>₱ 0.00</p>
+        </div>
+        <div class="card">
+          <h3>Total Revenue</h3>
+          <p>₱ 0.00</p>
+        </div>
+        <div class="card">
+          <h3>Products</h3>
+          <p>0</p>
+        </div>
+      </section>
+      <section class="chart placeholder">
+        <h2>Sales Over Time</h2>
+        <!-- Chart placeholder -->
+        <div style="height:200px;background:#e0e0e0;border-radius:8px;display:flex;align-items:center;justify-content:center;">Chart</div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

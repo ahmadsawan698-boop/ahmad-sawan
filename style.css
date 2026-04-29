@@ -1,0 +1,165 @@
+/* style.css - Global styles for the POS dashboard */
+:root {
+  --font-family: 'Inter', sans-serif;
+  --primary: hsl(210, 70%, 55%);
+  --secondary: hsl(210, 30%, 95%);
+  --bg-light: hsl(0, 0%, 100%);
+  --bg-dark: hsl(210, 30%, 12%);
+  --text-light: hsl(0, 0%, 10%);
+  --text-dark: hsl(0, 0%, 90%);
+  --card-bg: hsl(210, 30%, 96%);
+  --card-bg-dark: hsl(210, 30%, 15%);
+  --border-radius: 0.75rem;
+  --transition: 0.3s ease;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-light: var(--bg-dark);
+    --text-light: var(--text-dark);
+    --card-bg: var(--card-bg-dark);
+  }
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: var(--font-family);
+  background: var(--bg-light);
+  color: var(--text-light);
+  line-height: 1.5;
+  direction: ltr;
+}
+
+/* RTL override */
+[dir="rtl"] body { direction: rtl; }
+
+/* Layout */
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+.sidebar {
+  width: 250px;
+  background: var(--primary);
+  color: #fff;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+}
+.sidebar a {
+  color: #fff;
+  text-decoration: none;
+  padding: 0.75rem 1rem;
+  border-radius: var(--border-radius);
+  margin-bottom: 0.25rem;
+  transition: var(--transition);
+}
+.sidebar a:hover, .sidebar a.active {
+  background: rgba(255,255,255,0.2);
+}
+
+.main {
+  flex: 1;
+  padding: 1rem;
+  overflow-y: auto;
+}
+
+/* Top Navbar */
+.topnav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--secondary);
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #ddd;
+}
+.topnav .logo { font-weight: bold; font-size: 1.25rem; }
+.topnav .actions { display: flex; gap: 1rem; align-items: center; }
+.topnav button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  padding: 1rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  transition: var(--transition);
+}
+.card:hover { transform: translateY(-2px); }
+.card h3 { margin-bottom: 0.5rem; font-size: 1rem; color: var(--primary); }
+.card p { font-size: 1.5rem; font-weight: bold; }
+
+/* Tables */
+.table-wrapper { overflow-x: auto; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card-bg);
+}
+th, td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+}
+th { background: var(--primary); color: #fff; }
+tr:nth-child(even) { background: rgba(0,0,0,0.02); }
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: var(--transition);
+}
+.btn:hover { opacity: 0.9; }
+
+/* Modal (dialog) */
+dialog {
+  border: none;
+  border-radius: var(--border-radius);
+  padding: 2rem;
+  max-width: 500px;
+  width: 90%;
+}
+
+dialog::backdrop {
+  background: rgba(0,0,0,0.4);
+}
+
+
+/* Low stock highlight */
+.low-stock {
+  background: rgba(255,0,0,0.1);
+}
+
+/* Tabs navigation */
+.tabs {
+  display: flex;
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 1rem;
+}
+.tab {
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+.tab.active {
+  border-bottom: 2px solid var(--primary);
+  font-weight: bold;
+}
+.tab-content { display: none; }
+.tab-content.active { display: block; }

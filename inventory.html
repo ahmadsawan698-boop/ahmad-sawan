@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inventory - أدوات كهربائية</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <nav class="sidebar">
+      <div class="logo">⚡ أدوات كهربائية</div>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="products.html">Products</a>
+      <a href="inventory.html" class="active">Inventory</a>
+      <a href="sales.html">Sales</a>
+      <a href="reports.html">Reports</a>
+      <a href="customers.html">Customers</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+    <!-- Main Content -->
+    <main class="main">
+      <header class="topnav">
+        <div class="logo">⚙️ Inventory</div>
+        <div class="actions">
+          <button id="langToggle" data-lang="en">عربي</button>
+          <button id="profileBtn">User ▼</button>
+        </div>
+      </header>
+
+      <section class="search-bar">
+        <input type="text" placeholder="بحث عن عنصر..." class="btn" style="width:100%; max-width:300px;" />
+      </section>
+
+      <section class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Category</th>
+              <th>Quantity</th>
+              <th>Price</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="low-stock">
+              <td>Electric Drill</td>
+              <td>Tools</td>
+              <td>3</td>
+              <td>₱ 1,200.00</td>
+            </tr>
+            <tr>
+              <td>Screwdriver Set</td>
+              <td>Accessories</td>
+              <td>45</td>
+              <td>₱ 500.00</td>
+            </tr>
+            <!-- More rows can be added here -->
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

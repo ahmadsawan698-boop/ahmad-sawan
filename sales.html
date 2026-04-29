@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sales - أدوات كهربائية</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <nav class="sidebar">
+      <div class="logo">⚡ أدوات كهربائية</div>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="products.html">Products</a>
+      <a href="inventory.html">Inventory</a>
+      <a href="sales.html" class="active">Sales</a>
+      <a href="reports.html">Reports</a>
+      <a href="customers.html">Customers</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+    <main class="main">
+      <header class="topnav">
+        <div class="logo">⚙️ POS Sales</div>
+        <div class="actions">
+          <button id="langToggle" data-lang="en">عربي</button>
+          <button id="profileBtn">User ▼</button>
+        </div>
+      </header>
+
+      <section class="cards">
+        <div class="card">
+          <h3>Total Sales Today</h3>
+          <p>₱ 0.00</p>
+        </div>
+        <div class="card">
+          <h3>Total Revenue</h3>
+          <p>₱ 0.00</p>
+        </div>
+      </section>
+
+      <section class="sales-panel">
+        <div class="product-selection">
+          <h2>Products</h2>
+          <input type="text" placeholder="Search products..." class="search-input" />
+          <ul class="product-list">
+            <!-- Example product item -->
+            <li data-id="1" data-price="1200" class="product-item">
+              <span class="name">Example Drill</span>
+              <button class="add-to-cart btn">Add</button>
+            </li>
+            <!-- More items will be added dynamically -->
+          </ul>
+        </div>
+        <div class="cart-summary">
+          <h2>Cart</h2>
+          <ul class="cart-items"></ul>
+          <p class="total-price">Total: ₱ 0.00</p>
+          <button class="btn checkout-btn">Checkout</button>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

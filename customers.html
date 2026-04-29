@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customers - أدوات كهربائية</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <nav class="sidebar">
+      <div class="logo">⚡ أدوات كهربائية</div>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="products.html">Products</a>
+      <a href="inventory.html">Inventory</a>
+      <a href="sales.html">Sales</a>
+      <a href="reports.html">Reports</a>
+      <a href="customers.html" class="active">Customers</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+    <!-- Main Content -->
+    <main class="main">
+      <header class="topnav">
+        <div class="logo">⚙️ Customers</div>
+        <div class="actions">
+          <button id="langToggle" data-lang="en">عربي</button>
+          <button id="profileBtn">User ▼</button>
+        </div>
+      </header>
+      <section class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Phone</th>
+              <th>Address</th>
+              <th>History</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Ahmad Al‑Saud</td>
+              <td>+966 555 123456</td>
+              <td>Riyadh, Saudi Arabia</td>
+              <td><button class="btn">View</button></td>
+            </tr>
+            <tr>
+              <td>Fatima Hassan</td>
+              <td>+212 600 987654</td>
+              <td>Casablanca, Morocco</td>
+              <td><button class="btn">View</button></td>
+            </tr>
+            <!-- More rows can be added -->
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

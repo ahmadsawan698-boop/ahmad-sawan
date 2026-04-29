@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reports - أدوات كهربائية</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <nav class="sidebar">
+      <div class="logo">⚡ أدوات كهربائية</div>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="products.html">Products</a>
+      <a href="inventory.html">Inventory</a>
+      <a href="sales.html">Sales</a>
+      <a href="reports.html" class="active">Reports</a>
+      <a href="customers.html">Customers</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+    <main class="main">
+      <header class="topnav">
+        <div class="logo">⚙️ Reports</div>
+        <div class="actions">
+          <button id="langToggle" data-lang="en">عربي</button>
+          <button id="profileBtn">User ▼</button>
+        </div>
+      </header>
+      <!-- Tabs navigation -->
+      <div class="tabs">
+        <div class="tab active" data-target="daily">Daily</div>
+        <div class="tab" data-target="weekly">Weekly</div>
+        <div class="tab" data-target="monthly">Monthly</div>
+      </div>
+      <!-- Tab contents -->
+      <div id="daily" class="tab-content active">
+        <h2>Daily Report</h2>
+        <section class="chart placeholder">
+          <div style="height:200px;background:#e0e0e0;border-radius:8px;display:flex;align-items:center;justify-content:center;">Daily Chart</div>
+        </section>
+        <section class="table-wrapper">
+          <table>
+            <thead>
+              <tr><th>Product</th><th>Units Sold</th><th>Revenue</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Example Tool</td><td>10</td><td>₱ 1,200.00</td></tr>
+            </tbody>
+          </table>
+        </section>
+      </div>
+      <div id="weekly" class="tab-content">
+        <h2>Weekly Report</h2>
+        <section class="chart placeholder">
+          <div style="height:200px;background:#e0e0e0;border-radius:8px;display:flex;align-items:center;justify-content:center;">Weekly Chart</div>
+        </section>
+        <section class="table-wrapper">
+          <table>
+            <thead>
+              <tr><th>Product</th><th>Units Sold</th><th>Revenue</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Example Tool</td><td>70</td><td>₱ 8,400.00</td></tr>
+            </tbody>
+          </table>
+        </section>
+      </div>
+      <div id="monthly" class="tab-content">
+        <h2>Monthly Report</h2>
+        <section class="chart placeholder">
+          <div style="height:200px;background:#e0e0e0;border-radius:8px;display:flex;align-items:center;justify-content:center;">Monthly Chart</div>
+        </section>
+        <section class="table-wrapper">
+          <table>
+            <thead>
+              <tr><th>Product</th><th>Units Sold</th><th>Revenue</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Example Tool</td><td>300</td><td>₱ 36,000.00</td></tr>
+            </tbody>
+          </table>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
